@@ -25,4 +25,4 @@ The settlements themselves total about 4,559 ha. Because CocoaBiodiverse is desi
 
 
 ## Navigating the code and data
-The code, data, and information for the project contained here allow for the interpretation and replication of the application of the Verra SDVista Nature Framework for the calculation of Net Biodiversity Credits for the Cocoa Biodiverse Project. The additional pages in this wiki, [text](url) and Quantifying Biodiversity Outcomes, go into detail on how the calculations are performed. Please refer to them for further information.
+The code, data, and information for the project contained here allow for the interpretation and replication of the application of the Verra SDVista Nature Framework for the calculation of Net Biodiversity Credits for the Cocoa Biodiverse Project. The additional pages in this wiki, [Calculating Credit Baseline](https://github.com/maschmoeller/cacau_biodiverso/wiki/Calculating-the-Crediting-Baseline) and [Quantifying Biodiversity Outcomes](https://github.com/maschmoeller/cacau_biodiverso/wiki/Quantifying-biodiversity-outcomes), go into detail on how the calculations are performed.
