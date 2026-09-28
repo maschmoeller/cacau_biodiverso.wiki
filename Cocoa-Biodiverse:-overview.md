@@ -1,6 +1,6 @@
 This wiki page presents the context and workflow necessary to comprehend and replicate the quantification of Biodiversity Credits for the Cocoa Biodiverse project for certification by Verra under the Verra Biodiversity Framework v1.0.
 
-# ** Summary of the CocoaBiodiverse Project**
+# Summary of the CocoaBiodiverse Project
 CocoaBiodiverse – Recognising and Valuing Those Who Produce and Conserve is a 20-year biodiversity and sustainable-development project in southern Bahia, Brazil, designed under Verra’s SD VISta Nature Framework. Its central proposition is that biodiversity conservation in the Atlantic Forest can be strengthened by making the traditional cabruca cocoa agroforestry system economically viable while protecting the native forest remnants embedded within the cocoa-producing landscape. The project started on 11 May 2023 and has a crediting period through 10 May 2043.
 
 ## Overall purpose and goals
