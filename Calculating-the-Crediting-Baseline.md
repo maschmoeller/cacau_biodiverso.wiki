@@ -1,6 +1,6 @@
-Worflow for the calculation of the the crediting baseline, referring to the crediting baseline method selected in Step 8 of the Application of Methodology section. The calcultion follows a stepwise process specific for the method selected.
+Worflow for the calculation of the Crediting Baseline, as seen in Step 8 of the Application of Methodology section of Verra SDVista Nature Framework v1.1.
 
-For Cocoa Biodiverse, the method used was the Ecoregional Rate of Change Method.
+The calculation follows a stepwise process specific to the method selected. For the Cocoa Biodiverse Project, the method used was the Ecoregional Rate of Change Method.
 Below are the process descriptions for each step.
 
 Step E1. Identify relevant ecoregion
