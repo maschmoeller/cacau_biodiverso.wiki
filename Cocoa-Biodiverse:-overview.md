@@ -17,7 +17,7 @@ The broader sustainable-development objectives include improving access to finan
 The initial project instance encompasses seven agrarian-settlement groups in the municipalities of Camamu, Ibirapitanga, Ilhéus and Itacaré, in the State of Bahia, Brazil. Within these settlements, the initial Project Area/Extent is 4,178.21 hectares, consisting of 2,777.86 ha of Atlantic Forest remnants and 1,400.35 ha of cabruca cocoa agroforestry.
 The settlements themselves total about 4,559 ha. Because CocoaBiodiverse is designed as a grouped project, additional eligible settlements can subsequently be incorporated. The broader project boundary corresponds to the Baixo Sul and Litoral Sul territories of Bahia, encompassing 41 municipalities and approximately 2.23 million hectares; this larger boundary defines where future project instances may potentially be added.
 
-[General map v1 (1).pdf](https://github.com/user-attachments/files/32764478/General.map.v1.1.pdf)
+[Geographic scope.pdf](https://github.com/user-attachments/files/32764478/General.map.v1.1.pdf)
 
 **Navigating the code and data**
 
